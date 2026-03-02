@@ -1,5 +1,10 @@
 public class OOPSBannerApp {
     public static void main(String[] args) {
-        System.out.println("OOPS");
+        // Use Case 2: Render OOPS as Banner using Print Statements
+        System.out.println("  ***    ***   ****    *****  ");
+        System.out.println(" * * *  *   *  *   *  *     ");
+        System.out.println(" * * *  *   *  ****    ****    ");
+        System.out.println(" * * *  *   *  *            *   ");
+        System.out.println("  ***    ***   *       *****       ");
     }
 }
